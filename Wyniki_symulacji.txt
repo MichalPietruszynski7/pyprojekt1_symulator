@@ -1,0 +1,9 @@
+Number of Steps: 10000
+Time Step: 0.01
+Spring Constant: 10
+Mass: 2
+Damping Coefficient: 0.1
+Max Position: 1.00 m
+Max Velocity: 2.12 m/s
+Final Energy: 0.03 J
+Mean Energy: 0.99 J
