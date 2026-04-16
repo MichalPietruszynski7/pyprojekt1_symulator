@@ -1,9 +1,10 @@
-Number of Steps: 10000
-Time Step: 0.01
-Spring Constant: 10
-Mass: 2
-Damping Coefficient: 0.1
-Max Position: 1.00 m
-Max Velocity: 2.12 m/s
-Final Energy: 0.03 J
-Mean Energy: 0.99 J
+Number of Steps: 200
+Infection Rate (beta): 0.3
+Recovery Rate (gamma): 0.1
+Weight: 100
+Height: 100
+Peak Infected: 1392
+Max Infected Step Index: 110
+Total Infected: 9985
+Final Recovered: 9984
+End Time Step Index: None

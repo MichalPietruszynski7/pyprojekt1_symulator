@@ -1,8 +1,5 @@
 from abc import ABC, abstractmethod
 
-
-
-
 class StepRule(ABC):
     @abstractmethod
     def step(self, state):
@@ -17,7 +14,7 @@ class FinalAnalyzer(ABC):
     @abstractmethod
     def step_list(self, state, result, statistics):
         pass
-    
+    @abstractmethod
     def f_analyze(self, result):
         pass
 
